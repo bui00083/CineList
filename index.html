@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineList</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="top-bar">
+      <div class="brand">
+        <i class="fa-solid fa-film"></i>
+        <span>CineList</span>
+      </div>
+      
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="app"></main>
+
+
+    <div id="movie-modal" class="movie-modal hidden">
+      <div class="movie-modal-content" id="movie-modal-content"></div>
+    </div>
+
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#" data-page="discover" class="nav-item">
+            <i class="fa-solid fa-compass"></i>
+            <span>Discover</span>
+        </a>
+        <a href="#" data-page="wishlist" class="nav-item">
+            <i class="fa-solid fa-bookmark"></i>
+            <span>Wishlist</span>
+        </a>
+        <a href="#" data-page="watched" class="nav-item">
+            <i class="fa-solid fa-eye"></i>
+            <span>Watched</span>
+        </a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
